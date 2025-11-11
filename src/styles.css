@@ -1,0 +1,144 @@
+/* ESLint, Prettier, Dropdown and Carousel test */
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Inter", sans-serif;
+  --shadow:
+    rgba(0, 0, 0, 0.05) 0px 6px 10px 0px, rgba(0, 0, 0, 0.1) 0px 0px 0px 1px;
+  --color: #166e67;
+  --gap: 0.5rem;
+  --radius: 5px;
+}
+
+@media (min-aspect-ratio: 3/1) {
+  html {
+    font-size: 14vmin;
+  }
+}
+
+body {
+  margin: 2rem;
+  background-color: #b3e6f4;
+  font-size: 0.9rem;
+  color: black;
+}
+
+header span {
+  font-size: 2rem;
+}
+
+/***************************************************************************************
+ Dropdown
+ ***************************************************************************************/
+
+.btn {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  justify-content: flex-start;
+  column-gap: var(--gap);
+  padding: 0.6rem;
+  cursor: pointer;
+  border-radius: var(--radius);
+  border: none;
+  box-shadow: var(--shadow);
+  position: relative;
+  margin-top: 1rem;
+}
+
+.bx {
+  font-size: 1.1rem;
+}
+
+.dropdown {
+  position: absolute;
+  width: 250px;
+  box-shadow: var(--shadow);
+  border-radius: var(--radius);
+  margin-top: 0.3rem;
+  background: white;
+  visibility: hidden;
+  opacity: 0;
+  transform: translateY(0.5rem);
+  transition: all 0.1s cubic-bezier(0.16, 1, 0.5, 1);
+}
+
+.dropdown a {
+  display: flex;
+  align-items: center;
+  column-gap: var(--gap);
+  padding: 0.8rem 1rem;
+  text-decoration: none;
+  color: black;
+}
+
+.dropdown a:hover {
+  background-color: var(--color);
+  color: white;
+}
+
+.show {
+  visibility: visible;
+  opacity: 1;
+  transform: translateY(0rem);
+}
+
+.arrow {
+  transform: rotate(180deg);
+  transition: 0.2s ease;
+}
+
+/***************************************************************************************
+ Carousel
+ ***************************************************************************************/
+
+.div-container {
+  margin-top: 20rem;
+  display: flex;
+  max-width: 90%;
+}
+
+#slide2, #slide3, #slide4, #slide5{
+  opacity: 0.4;
+}
+
+.image {
+  width: 90%;
+}
+
+.previous, .next {
+  font-size: 2rem;
+}
+
+.previous{
+  margin-right: 1rem;
+}
+
+.next{
+  transform: rotate(180deg);
+  margin-left: 0.5rem;
+}
+
+button {
+  background-color: transparent;
+  border: none;
+}
+
+.slide-indicator{
+  text-align: center;
+}
+
+.current {
+  display: inline-block;
+  border: 0.1rem solid blue;
+  border-radius: 50%;
+  margin-top: 1rem;
+  height: 0.75rem;
+  width: 0.75rem;
+}
+
+#current1 {
+  background-color: blue;
+}
