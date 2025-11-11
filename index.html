@@ -1,0 +1,78 @@
+<!-- ESLint, Prettier, Dropdown and Carousel test -->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Dropdown and Carousel</title>
+  <script defer src="main.js"></script></head>
+
+  <body>
+
+    <header>
+      <span>Dropdown and Carousel</span>
+      <div class="container">
+        <button class="btn" id="btn">
+          Dropdown
+          <i class="bx bx-chevron-down" id="arrow"></i>
+        </button>
+        <div class="dropdown" id="dropdown">
+          <a href="#create">
+            <i class="bx bx-plus-circle"></i>
+            Create New
+          </a>
+          <a href="#draft">
+            <i class="bx bx-book"></i>
+            All Drafts
+          </a>
+          <a href="#move">
+            <i class="bx bx-folder"></i>
+            Move To
+          </a>
+          <a href="#profile">
+            <i class="bx bx-user"></i>
+            Profile Settings
+          </a>
+          <a href="#notification">
+            <i class="bx bx-bell"></i>
+            Notification
+          </a>
+          <a href="#settings">
+            <i class="bx bx-cog"></i>
+            Settings
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <div class="div-container">
+      <button class="previous">&#9664</button>
+      <div class="slide" id="slide1">
+        <img src="982ca5318499eba06f86.jpg" alt="Abyss" class="image">
+      </div>
+      <div class="slide" id="slide2">
+        <img src="91d4d38fc9135ae096bf.jpg" alt="Chains" class="image">
+      </div>
+      <div class="slide" id="slide3">
+        <img src="40e388d3f496ccc61d65.jpg" alt="Crown" class="image">
+      </div>
+      <div class="slide"id ="slide4">
+        <img src="3eb67368db3d597b7764.jpg" alt="Dissonance" class="image">
+      </div>
+      <div class="slide" id="slide5">
+        <img src="1895e06efdbf6ef09f66.jpg" alt="Empire" class="image">
+      </div>
+      <button class="next">&#9664</button>
+    </div>
+    <div class="slide-indicator">
+      <span class="current" id="current1"></span>
+      <span class="current" id="current2"></span>
+      <span class="current" id="current3"></span>
+      <span class="current" id="current4"></span>
+      <span class="current" id="current5"></span>
+    </div>
+
+  </body>
+
+</html>
